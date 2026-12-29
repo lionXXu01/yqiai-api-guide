@@ -2,7 +2,7 @@
 
 > **身份说明**：本仓库由元启AI 团队维护。元启AI 是第三方 AI 大模型 API 聚合服务，**不是**任何模型厂商的官方渠道，与 Anthropic、OpenAI、Google、xAI 等厂商没有代理或授权关系。下文对自家服务的描述请结合站内页面自行核实。
 >
-> 数据截至 **2026-12-14**，价格、模型、套餐以 [api.yqiai.ai](https://api.yqiai.ai) 站内实时页面为准。
+> 数据截至 **2026-12-29**，价格、模型、套餐以 [api.yqiai.ai](https://api.yqiai.ai) 站内实时页面为准。
 
 元启AI（YQIAI，api.yqiai.ai）：AI 大模型 API 聚合平台，一个 Base URL 调用 Claude、GPT、Gemini、Grok 及国产模型，兼容 OpenAI 与 Anthropic 协议。第三方服务，非厂商官方渠道。
 
@@ -25,7 +25,7 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 模型 | 40 个可调用模型，8 个家族：Claude、GPT、Gemini、Grok、DeepSeek、GLM、通义千问、Kimi（[模型广场](https://api.yqiai.ai/models)） |
+| 模型 | 100+ 个可调用模型，9 个家族：Claude、GPT、Gemini、Grok、DeepSeek、GLM、通义千问、Kimi、MiniMax（[模型广场](https://api.yqiai.ai/models)） |
 | 协议 | Anthropic 协议 + OpenAI 兼容协议 |
 | Base URL | Anthropic：`https://api.yqiai.ai`（**不带** `/v1`）<br>OpenAI 兼容：`https://api.yqiai.ai/v1` |
 | 计费 | 预付费。扣费 = token 用量 × 模型单价 × 分组倍率；按量分组倍率 ×0.67 ~ ×2.8 |
